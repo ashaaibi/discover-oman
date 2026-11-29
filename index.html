@@ -105,7 +105,7 @@ body:not([data-mode="intro"]) #gate{opacity:0;visibility:hidden}body[data-mode="
 @media (prefers-reduced-motion:reduce){#bubble.pop{animation:none}#panel,.pin,#hint,.ph img,.ph video,#vImg,#vVid,#vStrip button,#cheer,#tally{transition:none}#tally.bump{animation:none}}
 
 /* full screen: only shown inside an embed, where the frame is small */
-#full{position:fixed;z-index:40;left:calc(var(--s4) + var(--e-l));bottom:calc(var(--s4) + var(--e-b))}#full[hidden]{display:none}#full .un{display:none}#full[aria-pressed="true"] .go{display:none}#full[aria-pressed="true"] .un{display:inline}body[data-view="open"] #full{display:none}
+#full{position:fixed;z-index:2;left:calc(var(--s4) + var(--e-l));bottom:calc(var(--s4) + var(--e-b))}#full[hidden]{display:none}#full .un{display:none}#full[aria-pressed="true"] .go{display:none}#full[aria-pressed="true"] .un{display:inline}body[data-view="open"] #full{display:none}
 </style>
 </head>
 <body data-mode="intro" data-panel="closed">
